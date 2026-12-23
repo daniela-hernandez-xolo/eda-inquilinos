@@ -23,3 +23,10 @@ python eda_inquilinos.py
 - El tipo de música más frecuente es el reggaeton (30.0 %).
 
 Autora: Daniela Berenice Hernández Xolo.
+
+## Pregunta 21
+
+¿La renta que pueden pagar cambia según el nivel educativo? Sí, de forma
+gradual: la renta mediana sube de unos $7,700-$8,000 MXN en primaria a $9,000-$9,200
+en secundaria, $9,500 en maestría y $10,000 en universitaria. La gráfica está en
+`figuras/p21.png` y el cálculo al final de `eda_inquilinos.py`.
